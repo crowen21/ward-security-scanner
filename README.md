@@ -1,49 +1,41 @@
-# Sentinel Security Scanner
+# Ward Security Scanner
 
-Sentinel Security Scanner is a Python-based penetration testing GUI tool designed for remote web security scanning through Kali Linux over SSH. It centralizes Nmap, Nikto, and Nuclei scanning capabilities, and generates professional PDF reports for both technical teams and executive stakeholders.
+> Python-based penetration testing GUI for remote security scanning via Kali Linux over SSH.
+
+Ward centralizes Nmap, Nikto, and Nuclei scanning into a modern dark-themed GUI, generating professional PDF reports for technical teams and executive stakeholders.
 
 ## Features
+- 🔍 Remote Nmap scanning via SSH to Kali Linux
+- 🌐 Domain reconnaissance — IP resolution & subdomain enumeration  
+- 🐛 Nikto web vulnerability scanning
+- ⚡ Nuclei template-based security testing
+- 📄 PDF report generation with severity classification (Critical / Medium / Low)
+- 🖥️ Dark professional GUI with live scan progress
+- 🔌 SSH connection management with status indicator
 
-- Remote Nmap scanning via SSH
-- Nikto web vulnerability scanning
-- Nuclei template-based security testing
-- PDF report generation with executive summaries
-- Dark professional GUI with live scan progress
+## Stack
+- GUI: Python · customtkinter
+- Remote execution: paramiko (SSH)
+- Scanning: Nmap · Nikto · Nuclei
+- Reports: reportlab (PDF)
 
 ## Installation
-
-1. Install Python 3.11 or later.
-2. Install the required Python packages:
-
 ```bash
 pip install paramiko reportlab customtkinter
 ```
 
 ## Usage
-
-1. Run the GUI:
-
 ```bash
 python gui.py
 ```
-
-2. Enter the SSH credentials for your Kali Linux host.
-3. Enter the target IP or domain to scan.
-4. Choose a scan mode: Quick, Full, or Vulnerability.
-5. Optionally enable Nikto and Nuclei additional scans.
-6. Start scanning and review live progress in the interface.
-7. Generate the PDF report after the scan completes.
+1. Enter SSH credentials for your Kali Linux host
+2. Enter target IP or domain
+3. Choose scan mode: Quick, Full, or Vulnerability
+4. Review live progress and generate PDF report
 
 ## Legal Disclaimer
+For **authorized security testing only**. Do not use on systems you don't own or have explicit permission to test.
 
-Sentinel Security Scanner is intended for authorized security testing only. Do not use this tool on systems you do not own or have explicit permission to test. Unauthorized scanning and exploitation may violate laws and ethical guidelines. Always obtain prior authorization before performing security assessments.
-
-## Technologies
-
-- Python
-- Paramiko
-- ReportLab
-- CustomTkinter
-- Nmap
-- Nikto
-- Nuclei
+## Author
+**Sebastian Castillo** — Cybersecurity Engineering (UNAB) · GRC & Data Protection  
+[LinkedIn](https://www.linkedin.com/in/sebastian-castillo-lira-b57b1b14a/)
