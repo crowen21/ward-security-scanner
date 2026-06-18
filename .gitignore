@@ -1,0 +1,17 @@
+# Python cache and compiled files
+__pycache__/
+*.pyc
+
+# Environment and secret configuration
+.env
+*.env
+config.py
+*.secret
+*.key
+
+# Generated reports
+*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
